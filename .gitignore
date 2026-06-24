@@ -1,0 +1,18 @@
+# Microchip Studio build output
+Debug/
+Release/
+*.elf
+*.hex
+*.map
+*.lss
+*.eep
+*.srec
+
+# Microchip Studio user files
+*.atsup
+*.componentinfo.xml
+*.cproj.bak
+
+# Windows
+Thumbs.db
+desktop.ini
